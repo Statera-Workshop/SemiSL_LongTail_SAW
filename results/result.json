@@ -1,0 +1,17 @@
+{
+ "name": "semib_saw",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "balanced test top-1 (36 classes, long-tailed training)",
+ "value": 0.8567,
+ "chance": 0.7838,
+ "first10_loss": 0.72605,
+ "last10_loss": 0.06174,
+ "gpu_h": 0.042,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:34",
+ "notes": "SAW (Lai et al. 2022): FixMatch with smoothed adaptive class weights on the unlabelled loss, w_k = (max n^ / n^_k)^0.5 normalised to mean 1, n^ = EMA counts of confident pseudo-labels; Crop36-LT: 1044 labelled (max 71 / min 7 per class), 9529 unlabelled, 4000 steps; seed 777"
+}
